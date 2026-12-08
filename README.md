@@ -216,6 +216,16 @@ Built on [faster-whisper](https://github.com/SYSTRAN/faster-whisper),
 [python-docx](https://python-docx.readthedocs.io/), and
 [ffmpeg](https://ffmpeg.org/).
 
+## Support
+
+Transcript Genie is free and runs entirely on your own machine: no per-minute transcription
+bill, and no audio ever leaves your desk.
+
+If it saves you time or money, you can [sponsor the work](https://github.com/sponsors/sasha-thecornerspore-dev).
+Sponsorship pays for the code-signing certificates, test hardware and record fees
+behind these tools. It buys no priority support and no influence over the roadmap —
+bug reports and issues get the same attention either way.
+
 ## License
 
 [MIT](LICENSE) © 2026 the Transcript Genie authors
